@@ -6,6 +6,20 @@ Analysis of 891 Titanic passenger records using Python, pandas, NumPy, Matplotli
 
 ![Passenger survival counts](figures/01_survival_counts.png)
 
+## Power BI dashboard
+
+![Power BI dashboard](powerbi/images/01_dashboard.png)
+
+Survival rates for the 891 passengers, built in Power BI from the cleaned data.
+
+- **38.4%** survived overall; women **74.2%**, first class **63.0%**.
+- The age chart uses only the **714 recorded ages**: the 177 filled ages would pile up on a few median values.
+- Slicers: class, sex and port of embarkation.
+
+![How the data was cleaned](powerbi/images/02_how_the_data_was_cleaned.png)
+
+**File:** [`powerbi/Titanic.pbix`](powerbi/Titanic.pbix). Open the `.pbix` in the free [Power BI Desktop](https://powerbi.microsoft.com/desktop/); the data is stored inside the file, so no setup is needed. Page 2 lists every cleaning decision.
+
 ## Findings
 
 - 342 survivors and 549 non-survivors: **38.38% overall survival**.
